@@ -398,6 +398,4 @@ The current project can be extended into a more production-oriented Terraform re
 
 **Aditya Deshmukh**
 
-DevOps Engineer | AWS | Terraform | Jenkins | Linux | Git | Java | Spring Boot
-
 This project is intended as a practical demonstration of AWS infrastructure provisioning using Terraform.
